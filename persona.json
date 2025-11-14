@@ -1,0 +1,14 @@
+{
+    "nombre":"Juan gonzales",
+    "edad": 34,
+    "estudiante": false,
+    "direccion":{
+        "calle":"Ave. Primera no.555",
+        "ciudad":"Santo Domingo"
+    
+    },
+    "telefonos":[
+        "123 345 456",
+        "234 567 567"
+    ]
+}    
